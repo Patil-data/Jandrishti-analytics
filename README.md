@@ -1,5 +1,4 @@
 # Jandrishti-analytics
-# Jan Drishti Analytics
 
 A state-wise dashboard of Indian election results.
 
